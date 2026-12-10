@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Load Event</title>
+</head>
+
+<body>
+
+<p id="message">Welcome to JavaScript!</p>
+
+<button onclick="hideMessage()">
+    Hide
+</button>
+
+<button onclick="showMessage()">
+    Show
+</button>
+
+<script>
+
+function hideMessage() {
+
+    document.getElementById("message")
+        .style.display = "none";
+
+}
+
+function showMessage() {
+
+    document.getElementById("message")
+        .style.display = "inline";
+
+}
+
+</script>
+
+</body>
+</html>
